@@ -1,0 +1,9 @@
+# Environment variables
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Package lock (only if you intentionally want to ignore it)
+# package-lock.json
